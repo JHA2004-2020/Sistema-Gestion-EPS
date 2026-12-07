@@ -1,0 +1,113 @@
+{
+    "BA_seccion": [
+        {
+            "filtro": "CONSULTA PROGRAMA DE ADULTEZ (29-59)",
+            "pos_resultado": "BA"
+        },
+        {
+            "filtro": "CONSULTA PROGRAMA DE VEJEZ (60-80 Y MAS)",
+            "pos_resultado": "BA"
+        },
+        {
+            "filtro": "CONSULTA DE JUVENTUD  18 A 28 AÑOS",
+            "pos_resultado": "BA"
+        },
+        {
+            "filtro": "CONSULTA DE ADOLESCENCIA (12-17 AÑOS)",
+            "pos_resultado": "BA"
+        },
+        {
+            "filtro": "CONTROL CYD POR MEDICO INFANCIA 7D-11A",
+            "pos_resultado": "BA"
+        },
+        {
+            "filtro": "CONTROL CYD ENFERMERIA INFANCIA (7D-11A)",
+            "pos_resultado": "BA"
+        },
+        {
+            "filtro": "INGRESO CYD MEDICO 1ra INFANCIA (7D - 11 AÑOS)",
+            "pos_resultado": "BA"
+        }
+    ],
+    "BC_BD_seccion": [
+        {
+            "filtro": "ACETATO DE MEDROXIPROGESTERONA (ILEINE)(REG)",
+            "valor_bc": "9",
+            "pos_resultado_bc": "BC",
+            "pos_resultado_bd": "BD"
+        },
+        {
+            "filtro": "LEVONORGESTREL+ ETINILESTRADIOL(OCEIRA)(REG)",
+            "valor_bc": "5",
+            "pos_resultado_bc": "BC",
+            "pos_resultado_bd": "BD"
+        },
+        {
+            "filtro": "MEDROXIPROGESTERONA + CIPIONATO  ESTRADIOL( CICLOFEN)(REG)",
+            "valor_bc": "7",
+            "pos_resultado_bc": "BC",
+            "pos_resultado_bd": "BD"
+        },
+        {
+            "filtro": "ENANTATO DE NORETISTERONA+VALERATO ESTRADIOL(NOFERTYL)",
+            "valor_bc": "7",
+            "pos_resultado_bc": "BC",
+            "pos_resultado_bd": "BD"
+        },
+        {
+            "filtro": "INSERCION ANTICONCEPTIVO SUBDERMICO SINOIMPLANT  (UPF)",
+            "valor_bc": "3",
+            "pos_resultado_bc": "BC",
+            "pos_resultado_bd": "BD"
+        },
+        {
+            "filtro": "INSERCION DE DISPOSITIVO INTRAUTERINO ANTICONCEPTIVO (DIU) S",
+            "valor_bc": "1",
+            "pos_resultado_bc": "BC",
+            "pos_resultado_bd": "BD"
+        },
+        {
+            "filtro": "PRESERVATIVOS",
+            "valor_bc": "15",
+            "pos_resultado_bc": "BC",
+            "pos_resultado_bd": "BD"
+        }
+    ],
+    "AR_AU_seccion": [
+        {
+            "filtro": "CONTROL CYD POR MEDICO INFANCIA 7D-11A"
+        },
+        {
+            "filtro": "CONTROL CYD ENFERMERIA INFANCIA (7D-11A)"
+        },
+        {
+            "filtro": "INGRESO CYD MEDICO 1ra INFANCIA (7D - 11 AÑOS)"
+        }
+    ],
+    "BB_seccion": [
+        {
+            "filtro": "CONSULTA CONTROL ENFERMER UPF"
+        },
+        {
+            "filtro": "CONSULTA PRIMERA VEZ ENFERMER(UPF)"
+        }
+    ],
+    "BQ_seccion": [
+        {
+            "filtro": "CITOLOGIA CERVICUTERINA"
+        },
+        {
+            "filtro": "TOMA Y ENVIO DE MUESTRA CITOLOGIA VAGINAL"
+        }
+    ],
+    "DI_DJ_seccion": [
+        {
+            "filtro": "BACILOSCOPIA"
+        }
+    ],
+    "AY_AX_seccion": [
+        {
+            "filtro": "ASISTENCIA DEL PARTO CON O SIN EPISIORRAFIA O PERINEORRAFIA"
+        }
+    ]
+}

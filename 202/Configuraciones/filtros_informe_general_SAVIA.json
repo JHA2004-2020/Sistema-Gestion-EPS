@@ -1,0 +1,66 @@
+{
+    "CARGA DE DEXTROSA": {
+        "Posición Plantilla": "BF",
+        "Columna Fecha Plantilla": "DB"
+    },
+    "GLUCOSA 1 HORA": {
+        "Posición Plantilla": "BF",
+        "Columna Fecha Plantilla": "DB"
+    },
+    "GLUCOSA 2 HORAS": {
+        "Posición Plantilla": "BF",
+        "Columna Fecha Plantilla": "DB"
+    },
+    "GLUCOSA EN SUERO": {
+        "Posición Plantilla": "BF",
+        "Columna Fecha Plantilla": "DB"
+    },
+    "GLUCOSA": {
+        "Posición Plantilla": "BF",
+        "Columna Fecha Plantilla": "DB"
+    },
+    "INDICE ARTERIAL": {
+        "Posición Plantilla": "CR",
+        "Columna Fecha Plantilla": "DH"
+    },
+    "COLESTEROL DE ALTA DENSIDAD (HDL)": {
+        "Posición Plantilla": "CR",
+        "Columna Fecha Plantilla": "DH"
+    },
+    "COLESTEROL DE BAJA DENSIDAD (LDL) ": {
+        "Posición Plantilla": "CO",
+        "Columna Fecha Plantilla": "BU"
+    },
+    "CREATININA EN SUERO": {
+        "Posición Plantilla": "BD",
+        "Columna Fecha Plantilla": "DC"
+    },
+    "HEMOGLOBINA": {
+        "Posición Plantilla": "DA",
+        "Columna Fecha Plantilla": "CZ"
+    },
+    "Hepatitis B, ANTÍGENO DE SUPERFICIE (Ag HBs)": {
+        "Posición Plantilla": "CB",
+        "Columna Fecha Plantilla": "CA"
+    },
+    "SANGRE OCULTA EN MATERIA FECAL (GUAYACO O EQUIVALENTE)": {
+        "Posición Plantilla": "Y",
+        "Columna Fecha Plantilla": "BP"
+    },
+    "SEROLOGÍA PRUEBA CUALITATIVA TREPONEMICA": {
+        "Posición Plantilla": "CD",
+        "Columna Fecha Plantilla": "CC"
+    },
+    "SEROLOGÍA VDRL EN SUERO O LCR": {
+        "Posición Plantilla": "CD",
+        "Columna Fecha Plantilla": "CC"
+    },
+    "TRIGLICÉRIDOS": {
+        "Posición Plantilla": "CU",
+        "Columna Fecha Plantilla": "DO"
+    },
+    "VIH 1 Y 2, ANTICUERPOS": {
+        "Posición Plantilla": "CF",
+        "Columna Fecha Plantilla": "CE"
+    }
+}
